@@ -8,7 +8,7 @@ A guide for these can be found by clicking [Here](https://github.com/BuildBoy12/
 
 # Pro079 Configs
 
-All included `Modules` have configs that can be found by clicking [Here](https://github.com/BuildBoy12/pro079/wiki).
+All included `Modules` have configs that can be found by clicking [Here](https://github.com/BuildBoy12/pro079/wiki/Configs-for-Modules).
 
 All included `Ultimates` have configs that can be found by clicking [Here](https://github.com/BuildBoy12/pro079/wiki).
 | Config Option | Value Type | Default Value | Description |
