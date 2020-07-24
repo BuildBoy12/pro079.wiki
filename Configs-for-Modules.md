@@ -23,13 +23,13 @@
 # Info
 | Config Option | Value Type | Default Value | Description |
 |:------------------------:|:----------:|:-------------:|:------------------------------------------:|
-| `alive_level` | int | 60 | Minimum level required to see how many SCPs are alive. |
-| `decont_level` | int | 60 | Minimum level required to see the time until LCZ Decontamination. |
-| `escaped_level` | int | 60 | Minimum level required to view how many ClassD/Scientists have escaped. |
-| `rsc_cdp_level` | int | 60 | Minimum level required to view the amount of alive ClassD/Scientists. |
-| `mtf_chi_level` | int | 60 | Minimum level required to view the amount of alive MTF/Chaos. |
-| `gen_level` | int | 60 | Minimum level required to view the status of generators. |
-| `mtf_est_level` | int | 60 | Minimum level required to view the estimated time until MTF spawns. |
+| `alive_level` | int | 1 | Minimum level required to see how many SCPs are alive. |
+| `decont_level` | int | 2 | Minimum level required to see the time until LCZ Decontamination. |
+| `escaped_level` | int | 2 | Minimum level required to view how many ClassD/Scientists have escaped. |
+| `rsc_cdp_level` | int | 2 | Minimum level required to view the amount of alive ClassD/Scientists. |
+| `mtf_chi_level` | int | 3 | Minimum level required to view the amount of alive MTF/Chaos. |
+| `gen_level` | int | 1 | Minimum level required to view the status of generators. |
+| `mtf_est_level` | int | 3 | Minimum level required to view the estimated time until MTF spawns. |
 | `mtf_op` | bool | true | Gives a much more accurate estimated time for when MTF will spawn when enabled. |
 | `long_time` | bool | true | Parses all time into seconds when enabled. |
 | `color` | string | `red` | Color that the stylizer will use. |
