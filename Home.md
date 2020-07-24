@@ -3,9 +3,6 @@ To change aliases for the included commands (`.079 cops` instead of `.079 mtf`),
 
 Make sure to check the rest of the translations and change them to match as well in order to minimize confusion.
 
-# Translations
-A guide for these can be found by clicking [Here](https://github.com/BuildBoy12/pro079/wiki).
-
 # Pro079 Configs
 
 All included `Modules` have configs that can be found by clicking [Here](https://github.com/BuildBoy12/pro079/wiki/Configs-for-Modules).
